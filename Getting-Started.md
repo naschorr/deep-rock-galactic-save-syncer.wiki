@@ -1,4 +1,4 @@
-# Getting Started with DRG Save Syncer## 
+# Getting Started
 Getting started with DRGSS is easy, regardless of it being your first time on a new platform, or if you've been manually syncing the save files for ages.
 
 ## Syncing existing saves
