@@ -39,5 +39,5 @@ DRG's actually got a pretty robust save file manager built into the game! From t
 ### Restoring save files
 Hit the `Restore Save` button near the top of the screen to see a list of all available save files (local and remote!). Find the one you want to restore and click on it. Confirm that you want to restore that save by hitting the `Yes` button at the confirmation interface that pops up.
 
-### Logs
+## Logs
 The logs are available at: `%localappdata%\Programs\deep-rock-galactic-save-syncer\resources\bin\logs`. The latest log file will always be `drgss.log`, but older ones are available as well. If you're having issues with DRGSS, please provide a log file if possible.
