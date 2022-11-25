@@ -6,18 +6,22 @@ Head over the the [DRGSS releases](https://github.com/naschorr/deep-rock-galacti
 
 Once it has downloaded, just run the executable to install it. You'll probably get a warning about it being an untrusted file, but you can skip past that and continue with the installation. DRGSS is fully open source and available for you to examine if you've got any hesitations about installing it.
 
-## Syncing existing saves
-1. Open up DRGSS
-    - Notice how both the Steam and Xbox saves are appearing in the tool, and the oldest (based on Dwarf progress) is selected to sync up with the latest save.
-2. Sync your saves!
+## Using DRGSS
+Once you've opened the app, you'll see this interface: 
 
-## Syncing an existing save to a new platform for the first time
-1. Download and install DRG on the new platform
-2. Start DRG on the new platform, skipping past the tutorial
-3. Once you've arrived in the space rig, exit the game completely. This generates the new save file, which DRGSS can then find!
-4. Start up DRGSS (or restart it if it was already open)
-    - Both the Steam and Xbox saves should now be appearing in the tool, and the sync button should mention syncing the new platform up to the old one.
-5. Sync your saves!
+<p align="center"><img src="https://raw.githubusercontent.com/naschorr/deep-rock-galactic-save-syncer/master/resources/images/example.png" width="800"/></p>
+
+On the left is the Steam save file, and on the right is the Xbox save file. Both save files display information about each dwarf, like their current level, experience, and promotion. They also display some metadata at the bottom, like the name of the save file and when it was last updated. Note that you can click on each save file to choose which one will overwrite the other.
+
+<p align="center"><img src="https://raw.githubusercontent.com/naschorr/deep-rock-galactic-save-syncer/main/resources/images/example_comparison.png" /></p>
+
+Between the save files are comparison operators to illustrate the relative difference between dwarves as well as when the save file was modified. A `>` symbol indicates that the item on the left has progressed further, or is newer. The opposite is true for a `<` symbol. As you'd expect, the `=` symbol indicates that the dwarves are at the same level, or that the save files were modified at the same time.
+
+<p align="center"><img src="https://raw.githubusercontent.com/naschorr/deep-rock-galactic-save-syncer/main/resources/images/example_button_xbox_steam.png" /></p>
+
+Clicking the big button at the bottom will sync up your files, overwriting the save file with less progression, or by forcing the selected file to overwrite the other one. Basically, this button will always tell you what it'll do before you click on it, so you'll never be surprised.
+
+Also, be sure to check out the [Troubleshooting](https://github.com/naschorr/deep-rock-galactic-save-syncer/wiki/Troubleshooting) guide if you have any issues while using the app.
 
 ## Updating DRGSS
 Updating is just as easy as installation, just download the new version and install it. The old version will be removed and any existing shortcuts will point to the new version!
