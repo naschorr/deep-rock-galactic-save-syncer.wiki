@@ -20,6 +20,8 @@ Between the save files are comparison operators to illustrate the relative diffe
 
 Clicking the big button at the bottom will sync up your files, overwriting the save file with less progression, or by forcing the selected file to overwrite the other one. Basically, this button will always tell you what it'll do before you click on it, so you'll never be surprised.
 
+Want to learn more about the features that DRGSS provides? Check out the [readme](https://github.com/naschorr/deep-rock-galactic-save-syncer/blob/main/README.md) file.
+
 Also, be sure to check out the [Troubleshooting](https://github.com/naschorr/deep-rock-galactic-save-syncer/wiki/Troubleshooting) guide if you have any issues while using the app.
 
 # Updating DRGSS
