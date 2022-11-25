@@ -1,12 +1,11 @@
-# Getting Started
 Getting started with DRGSS is easy, regardless of it being your first time on a new platform, or if you've been manually syncing the save files for ages.
 
-## Installing DRGSS
+# Installing DRGSS
 Head over the the [DRGSS releases](https://github.com/naschorr/deep-rock-galactic-save-syncer/releases) page, and download the executable for the latest version (at the top).
 
 Once it has downloaded, just run the executable to install it. You'll probably get a warning about it being an untrusted file, but you can skip past that and continue with the installation. DRGSS is fully open source and available for you to examine if you've got any hesitations about installing it.
 
-## Using DRGSS
+# Using DRGSS
 Once you've opened the app, you'll see this interface: 
 
 <p align="center"><img src="https://raw.githubusercontent.com/naschorr/deep-rock-galactic-save-syncer/master/resources/images/example.png" width="800"/></p>
@@ -23,5 +22,5 @@ Clicking the big button at the bottom will sync up your files, overwriting the s
 
 Also, be sure to check out the [Troubleshooting](https://github.com/naschorr/deep-rock-galactic-save-syncer/wiki/Troubleshooting) guide if you have any issues while using the app.
 
-## Updating DRGSS
+# Updating DRGSS
 Updating is just as easy as installation, just download the new version and install it. The old version will be removed and any existing shortcuts will point to the new version!
